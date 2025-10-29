@@ -1,0 +1,152 @@
+    1  sudo apt upgrade
+    2  sudo apt update
+    3  clear
+    4  sudo apt install bzip2
+    5  ssh-keygen
+    6  cat $HOME/.ssh/*.pub
+    7  cd
+    8  mkdir repogit
+    9  cd repogit/
+   10  pwd
+   11  git clone git@github.com:Riot009/TP_AySO.git
+   12  sudo atp install git
+   13  sudo apt install git
+   14  git clone git@github.com:Riot009/TP_AySO.git
+   15  cd TP_AySO/
+   16  ls -l
+   17  cat /etc/os-release
+   18  man grep
+   19  grep -i HOME_URL /etc/os-release
+   20  grep home_url /etc/os-release
+   21  grep a home_url /etc/os-release
+   22  grep -i home_url /etc/os-release
+   23  whoami
+   24  echo “Usuario=$(whoami)” > datos_usuario.txt
+   25  git add .
+   26  git config --global user.email "diego.zabaleta09@gmail.com"
+   27  git config --global user.name "Riot009"
+   28  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+   29  git status
+   30  git push
+   31  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+   32  git commit -m “feat: Añadiendo información de CPU”
+   33  git add .
+   34  git commit -m “feat: Añadiendo información de CPU”
+   35  git add .
+   36  git commit -m “feat: Añadiendo información de CPU”
+   37  git add .
+   38  git status
+   39  clear
+   40  cat <<EOF >> README.md 
+   41  Alumno: Diego Zabaleta 
+   42  Div 315 Turno Noche
+   43  EOF
+   44  git add README.md datos_usuario.txt
+   45  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+   46  git push
+   47  history -a
+   48  cp ~/.bash_history ./Historial_comandos_Diego.txt
+   49  git add Historial_comandos_Diego.txt 
+   50  git commit -m "ADD: Historial de comandos de Diego"
+   51  git push
+   52  git status
+   53  clear
+   54  code
+   55  sudo snap install code
+   56  sudo snap install vscode
+   57  sudo snap install go
+   58  sudo snap install go --classic
+   59  go versio
+   60  sudo snap install visual studio
+   61  go run main.go
+   62  wpd
+   63  clear
+   64  ls -l
+   65  cd holamundo
+   66  cd HolaMundo/
+   67  go run main.go 
+   68  sudo apt install EOF
+   69  go run main.go 
+   70  clear
+   71  sudo run go main.go 
+   72  go run main.go 
+   73  sudo go run main.go 
+   74  clear
+   75  cd ..
+   76  cd Paquetes/
+   77  go run main.go
+   78  ls -l
+   79  go run main.go
+   80  cd
+   81  cd Desktop/
+   82  mkdir LVM
+   83  cd LVM/
+   84  sudo apt install lvm2
+   85  clear
+   86  lsblk 
+   87  sudo fdisk /dev/sdb 
+   88  sudo fdisk /dev/sdd 
+   89  sudo fdisk /dev/sdc
+   90  lsblk
+   91  sudo pvcreate /dev/sdb1 /dev/sdc1 /dev/sdd1
+   92  sudo vgcreate nodocentral /dev/sdb1 /dev/sdc1 /dev/sdd1
+   93  sudo lvcreate -L +3G -n sitios nodocentral 
+   94  sudo lvcreate -L +5G -n salvas nodocentral 
+   95  sudo lvextend -L +1G /dev/mapper/sitios
+   96  sudo lvextend -L +1G /dev/nodocentral/sitios
+   97  sudo mkfs.ext4 /dev/nodocentral/sitios
+   98  sudo mkfs.ext4 /dev/nodocentral/salvas
+   99  tree /mnt
+  100  sudo snap install tree
+  101  tree /mnt
+  102  sudo mkdir -p /mnt/{sitios,salvas}
+  103  tree /mnt
+  104  ls -l
+  105  ls
+  106  ls -l /mnt
+  107  sudo apt install tree
+  108  tree /mnt
+  109  sudo tree /mnt
+  110  sudo mount /dev/nodocentral/salvas /mnt/salvas
+  111  sudo mount /dev/nodocentral/sitios /mnt/sitios
+  112  df -h
+  113  sudo echo "Archivo de prueba" > /mnt/sitios/prueba.txt
+  114  sudo echo "Archivo de prueba">/mnt/sitios/prueba.txt
+  115  sudo chmod 777 /mnt/sitios/
+  116  sudo echo "Archivo de prueba">/mnt/sitios/prueba.txt
+  117  ls -l /mnt/sitios
+  118  sudo unmount /dev/nodocentral/sitios
+  119  sudo umount /dev/nodocentral/sitios
+  120  sudo umount /dev/nodocentral/salvas
+  121  sudo lvremove /dev/nodocentral/sitios
+  122  sudo lvremove /dev/nodocentral/salvas
+  123  sudo lvremove /dev/nodocentral/sitios
+  124  sudo umount /dev/nodocentral/sitios
+  125  sudo lvremove /dev/nodocentral/sitios
+  126  sudo vgremove /dev/nodocentral
+  127  sudo pvremove /dev/sdb1 /dev/sdc1 /dev/sdd1
+  128  sudo fdisk /dev/sdb
+  129  sudo fdisk /dev/sdc
+  130  sudo fdisk /dev/sdd
+  131  lsblk
+  132  sudo fdisk /dev/sdb
+  133  lsblk
+  134  sudo mkfs.ext4 /dev/sdb5
+  135  sudo mkfs.ext4 /dev/sdb6
+  136  sudo mkfs.ext4 /dev/sdb7
+  137  sudo mkfs.ext4 /dev/sdb8
+  138  sudo mkfs.ext4 /dev/sdb9
+  139  sudo mkfs.ext4 /dev/sdb10
+  140  sudo mkdir -p /mnt/p{1..6}
+  141  ls -l /mnt/
+  142  sudo mount /dev/sdb5 /mnt/p1
+  143  sudo mount /dev/sdb6 /mnt/p2
+  144  sudo mount /dev/sdb7 /mnt/p3
+  145  sudo mount /dev/sdb8 /mnt/p4
+  146  sudo mount /dev/sdb9 /mnt/p5
+  147  sudo mount /dev/sdb10 /mnt/p6
+  148  ssh-keygen
+  149  cat $HOME/.ssh/*.pub
+  150  git clone https://github.com/Riot009/T.P.-2-AySO.git
+  151  cd T.P.-2-AySO/
+  152  history > history.txt
